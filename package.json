@@ -1,0 +1,9 @@
+{
+  "name": "pokevault",
+  "version": "23.0.0",
+  "description": "PokéVault — Pokémon card & sealed product portfolio tracker with live TCG prices, price history chart, trade analyser, public portfolio sharing, and full mobile support.",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {}
+}
